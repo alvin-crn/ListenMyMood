@@ -1,0 +1,38 @@
+{% extends 'base.html.twig' %}
+
+{% block title %} {{ page_title }} {% endblock %}
+
+{% block body %}
+<div class="main-container">
+    <img src="{{ asset('img/vinyl.png') }}" alt="vinyl" id="vinyl-logo">
+    <div class="main-container-playlist">
+        <h1>{{ page_title }}</h1>
+        <p>Bienvenue sur ListenMyMood - ton humeur, ta musique 🎵</p>
+        <div class="select-emoji-container">
+            <button id="emoji-btn">😀</button>
+            <div class="emoji-container">
+                <emoji-picker id="emoji-picker" class="dark" style="display: none;"></emoji-picker>
+            </div>
+        </div>
+        <div class="loader-container">
+            <div class="music-loader" style="display: none;" id="loader-playlist">
+                <div class="line line1"></div>
+                <div class="line line2"></div>
+                <div class="line line3"></div>
+            </div>
+        </div>
+        <div class="list-playlist"></div>
+    </div>
+    <div class="main-container-track">
+        <div class="loader-container">
+            <div class="music-loader" style="display: none;" id="loader-tracks">
+                <div class="line line1"></div>
+                <div class="line line2"></div>
+                <div class="line line3"></div>
+            </div>
+        </div>
+        <div class="list-track"></div>
+        <a href="" target="_blank"><button type="button" class="open-playlist-btn">Ouvrir dans Spotify</button></a>
+    </div>
+</div>
+{% endblock %}
