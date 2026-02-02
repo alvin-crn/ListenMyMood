@@ -51,4 +51,4 @@ L’objectif du projet est de créer une interface simple et interactive pour na
 
 1. Sélectionne un emoji représentant ton humeur.
 2. Clique sur une playlist pour afficher ses musiques.
-3. Clique sur _Ouvrir dans Spotify_ accéder directement à la playlist dans Spotify.
+3. Clique sur _Ouvrir dans Spotify_ pour accéder directement à la playlist dans Spotify.
